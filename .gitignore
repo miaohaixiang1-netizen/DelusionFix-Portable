@@ -1,0 +1,16 @@
+﻿**/target/
+**/*.rs.bk
+*.pdb
+*.log
+*.log.err
+cache/
+data/
+dist/
+logs/
+game-dir.txt
+options.ini
+!template/options.ini
+settings.ini
+.DS_Store
+Thumbs.db
+releases/
